@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Sports & Broadcast | YouTube Live Streaming Gujarat</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #0b1120;
+            color: #f8fafc;
+            line-height: 1.6;
+            padding-bottom: 75px;
+        }
+        /* Top Live Bar */
+        .top-bar {
+            background-color: #dc2626;
+            color: #ffffff;
+            text-align: center;
+            padding: 8px 15px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        /* Hero Section */
+        header {
+            background: radial-gradient(circle at top, #1e293b 0%, #0b1120 85%);
+            padding: 55px 20px 45px 20px;
+            text-align: center;
+            border-bottom: 1px solid #1e293b;
+        }
+        .badge {
+            display: inline-block;
+            background-color: rgba(239, 68, 68, 0.15);
+            color: #f87171;
+            border: 1px solid #ef4444;
+            padding: 5px 14px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+        header h1 {
+            font-size: 2.6rem;
+            color: #ffffff;
+            font-weight: 800;
+            margin-bottom: 14px;
+            line-height: 1.2;
+        }
+        header h1 span {
+            color: #f59e0b;
+        }
+        header p {
+            font-size: 1.08rem;
+            color: #cbd5e1;
+            max-width: 780px;
+            margin: 0 auto 30px auto;
+        }
+        /* Buttons */
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 26px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.02rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.08);
+        }
+        .btn-whatsapp {
+            background-color: #16a34a;
+            color: #ffffff;
+        }
+        .btn-call {
+            background-color: #ef4444;
+            color: #ffffff;
+        }
+        .btn-yt {
+            background-color: #1e293b;
+            color: #ffffff;
+            border: 1px solid #475569;
+        }
+        /* Container */
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 45px 20px;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+        .section-header h2 {
+            font-size: 1.9rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        .section-header p {
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+        .service-card {
+            background-color: #151f32;
+            padding: 25px 20px;
+            border-radius: 14px;
+            border: 1px solid #26334d;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+        .service-card:hover {
+            border-color: #f59e0b;
+            transform: translateY(-3px);
+        }
+        .service-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+        .service-card h3 {
+            color: #f8fafc;
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+        }
+        .service-card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+        /* Videos Grid */
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+        .video-box {
+            background-color: #151f32;
+            padding: 16px;
+            border-radius: 14px;
+            border: 1px solid #26334d;
+        }
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            background: #000;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .video-tag {
+            display: inline-block;
+            margin-top: 14px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #f59e0b;
+            text-transform: uppercase;
+        }
+        .video-box h4 {
+            margin-top: 4px;
+            color: #f8fafc;
+            font-size: 1.1rem;
+        }
+        /* Contact Banner */
+        .contact-section {
+            background: linear-gradient(135deg, #1e293b 0%, #151f32 100%);
+            padding: 40px 25px;
+            border-radius: 16px;
+            text-align: center;
+            border: 1px solid #334155;
+        }
+        .contact-section h2 {
+            color: #ffffff;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        .contact-section p {
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto 25px auto;
+        }
+        footer {
+            text-align: center;
+            padding: 25px 15px;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #1e293b;
+            margin-top: 40px;
+        }
+        /* Mobile Sticky Bottom Bar */
+        .sticky-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: #0f172a;
+            border-top: 1px solid #334155;
+            display: flex;
+            padding: 10px 15px;
+            gap: 10px;
+            z-index: 999;
+        }
+        .sticky-bar a {
+            flex: 1;
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: #ffffff;
+        }
+        @media (min-width: 768px) {
+            .sticky-bar {
+                display: none;
+            }
+            body {
+                padding-bottom: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        🔴 સમગ્ર ગુજરાતમાં Full HD YouTube લાઈવ સ્ટ્રીમિંગ બુકિંગ ચાલુ છે
+    </div>
+
+    <header>
+        <div class="badge">MALI STUDIO & MALI SPORTS LIVE • BHAVNAGAR</div>
+        <h1>Global Sports & <span>Broadcast</span></h1>
+        <p>ક્રિકેટ, ફૂટબોલ, વોલીબોલ, બેડમિન્ટન, ટેબલ ટેનિસ અને પિકલબોલ ટુર્નામેન્ટ (લાઈવ સ્કોરબોર્ડ સાથે) તેમજ શ્રીમદ્ ભાગવત કથા, રામ કથા અને ડાક ડમરુંનું મલ્ટી-કેમેરા Full HD YouTube લાઈવ પ્રસારણ.</p>
+        <div class="cta-buttons">
+            <a href="https://wa.me/919737698480?text=નમસ્તે,%20મારે%20YouTube%20લાઈવ%20સ્ટ્રીમિંગ%20માટે%20માહિતી%20જોઈએ%20છે." target="_blank" class="btn btn-whatsapp">💬 WhatsApp પર મેસેજ કરો</a>
+            <a href="tel:+919737698480" class="btn btn-call">📞 કોલ કરો: +91 97376 98480</a>
+            <a href="https://www.youtube.com/@malisportlive" target="_blank" class="btn btn-yt">▶️ YouTube ચેનલ</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="section-header">
+            <h2>અમારી લાઈવ સ્ટ્રીમિંગ સર્વિસ</h2>
+            <p>દરેક પ્રકારના સ્પોર્ટ્સ અને ધાર્મિક-સાંસ્કૃતિક કાર્યક્રમો માટે પ્રોફેશનલ સેટઅપ</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🏏</div>
+                <h3>ક્રિકેટ ટુર્નામેન્ટ</h3>
+                <p>લાઈવ સ્કોરબોર્ડ ઓવરલે, મલ્ટી-કેમેરા એંગલ, રિપ્લે અને હાઈલાઈટ્સ સાથે પ્રોફેશનલ મેચ લાઈવ.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏸</div>
+                <h3>ઈન્ડોર અને આઉટડોર સ્પોર્ટ્સ</h3>
+                <p>ફૂટબોલ, વોલીબોલ, બેડમિન્ટન (ફૂલ રેકેટ), ટેબલ ટેનિસ અને પિકલબોલ ટુર્નામેન્ટનું સીધું પ્રસારણ.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🕉️</div>
+                <h3>કથા અને ધાર્મિક ઉત્સવ</h3>
+                <p>રામ કથા, ભાગવત કથા, નવચંડી યજ્ઞ અને મંદિર મહોત્સવનું સ્પષ્ટ સાઉન્ડ અને HD ક્વોલિટીમાં લાઈવ.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🥁</div>
+                <h3>ડાક ડમરું અને લોકડાયરો</h3>
+                <p>ડાક ડમરું, સંતવાણી, ભજન સંધ્યા અને સાંસ્કૃતિક ઈવેન્ટ્સનું YouTube પર લાઈવ પ્રસારણ.</p>
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>અમારા લાઈવ સ્ટ્રીમિંગના નમૂના</h2>
+            <p>ક્વોલિટી અને લાઈવ કવરેજ જોવા માટે નીચેના વીડિયો પ્લે કરો</p>
+        </div>
+
+        <div class="videos-grid">
+            <!-- વીડિયો 1: ક્રિકેટ ટુર્નામેન્ટ -->
+            <div class="video-box">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/k3_JnjOoaHg" allowfullscreen></iframe>
+                </div>
+                <span class="video-tag">🏏 Cricket Live Broadcast</span>
+                <h4>રાજકોટ 11 vs ભાવનગર સેમી ફાઈનલ | ઇન્ટર કોર્પોરેશન ક્રિકેટ ટુર્નામેન્ટ</h4>
+            </div>
+
+            <!-- વીડિયો 2: રામ કથા -->
+            <div class="video-box">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/r_sNyFnDPBU" allowfullscreen></iframe>
+                </div>
+                <span class="video-tag">🕉️ Katha Live Broadcast</span>
+                <h4>શ્રી રામચરિત માનસ જ્ઞાનયજ્ઞ (ભવ્ય રામકથા) - અયોધ્યા ધામ</h4>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <h2>તમારી ઈવેન્ટનું લાઈવ બુકિંગ કરવા આજે જ સંપર્ક કરો</h2>
+            <p>ભાવનગર અને સમગ્ર ગુજરાતમાં સ્પોર્ટ્સ ટુર્નામેન્ટ, કથા કે ડાક ડમરુંના YouTube લાઈવ સ્ટ્રીમિંગ માટે તારીખ બુક કરાવો.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/919737698480?text=નમસ્તે,%20મારે%20YouTube%20લાઈવ%20સ્ટ્રીમિંગ%20બુક%20કરવું%20છે." target="_blank" class="btn btn-whatsapp">💬 WhatsApp: 97376 98480</a>
+                <a href="tel:+919737698480" class="btn btn-call">📞 ડાયરેક્ટ કોલ કરો</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Global Sports & Broadcast | Mali Studio & Mali Sports Live, Bhavnagar.
+    </footer>
+
+    <!-- Mobile Sticky Bottom Buttons -->
+    <div class="sticky-bar">
+        <a href="https://wa.me/919737698480?text=નમસ્તે,%20મારે%20YouTube%20લાઈવ%20સ્ટ્રીમિંગ%20માટે%20માહિતી%20જોઈએ%20છે." target="_blank" style="background-color: #16a34a;">💬 WhatsApp</a>
+        <a href="tel:+919737698480" style="background-color: #ef4444;">📞 Call Now</a>
+    </div>
+
+</body>
+</html>
