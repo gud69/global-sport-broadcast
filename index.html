@@ -5,12 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mali Studio & Mali Sports Live | Photography & Live Broadcast</title>
     <link rel="icon" type="image/png" href="02.png">
+    
+    <!-- Premium Google Fonts for Letterhead, English Titles & Clean Gujarati -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Gujarati', sans-serif;
         }
         html {
             scroll-behavior: smooth;
@@ -18,8 +24,9 @@
         body {
             background-color: #ffffff;
             color: #1e293b;
-            line-height: 1.65;
+            line-height: 1.7;
             padding-bottom: 70px;
+            -webkit-font-smoothing: antialiased;
         }
 
         /* Top Subtle Announcement Bar */
@@ -27,24 +34,27 @@
             background-color: #0f172a;
             color: #f8fafc;
             text-align: center;
-            padding: 8px 15px;
-            font-size: 0.85rem;
+            padding: 9px 15px;
+            font-size: 0.86rem;
             font-weight: 500;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.6px;
         }
         .top-bar span {
-            color: #d4af37;
+            color: #e5c158;
             font-weight: 700;
+            letter-spacing: 0.8px;
         }
 
-        /* Clean White Photographer Navbar */
+        /* Luxury Photographer Letterhead / Navbar */
         .navbar {
-            background-color: #ffffff;
-            border-bottom: 1px solid #e2e8f0;
-            padding: 12px 24px;
+            background-color: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-bottom: 1.5px solid #e5dec9;
+            padding: 14px 24px;
             position: sticky;
             top: 0;
             z-index: 100;
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
         }
         .nav-container {
             max-width: 1160px;
@@ -60,14 +70,15 @@
             gap: 14px;
         }
         .brand-round-logo {
-            width: 52px;
-            height: 52px;
+            width: 56px;
+            height: 56px;
             border-radius: 50%;
             object-fit: cover;
-            border: 1.5px solid #c59b27;
+            border: 2px solid #c59b27;
+            box-shadow: 0 3px 12px rgba(197, 155, 39, 0.25);
         }
         .brand-wordmark-img {
-            height: 44px;
+            height: 48px;
             width: auto;
             object-fit: contain;
             display: block;
@@ -75,13 +86,14 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 24px;
+            gap: 26px;
         }
         .nav-links a {
             text-decoration: none;
-            color: #334155;
+            color: #1e293b;
             font-weight: 600;
-            font-size: 0.95rem;
+            font-size: 0.96rem;
+            letter-spacing: 0.3px;
             transition: color 0.2s;
         }
         .nav-links a:hover {
@@ -90,62 +102,70 @@
         .nav-cta {
             background-color: #0f172a;
             color: #ffffff !important;
-            padding: 10px 20px;
+            padding: 10px 22px;
             border-radius: 6px;
-            font-size: 0.9rem !important;
-            letter-spacing: 0.3px;
+            font-size: 0.92rem !important;
+            font-weight: 700 !important;
+            letter-spacing: 0.5px;
+            border: 1px solid #0f172a;
         }
         .nav-cta:hover {
             background-color: #b4860b;
+            border-color: #b4860b;
         }
 
-        /* Luxury Light Hero Section */
+        /* Luxury Light Hero Section (Editorial Letterhead Style) */
         header {
-            background-color: #faf9f6;
-            padding: 55px 20px 65px 20px;
+            background: linear-gradient(180deg, #faf8f3 0%, #ffffff 100%);
+            padding: 58px 20px 65px 20px;
             text-align: center;
-            border-bottom: 1px solid #eae6df;
+            border-bottom: 1px solid #eae4d7;
         }
         .studio-tag {
             display: inline-block;
-            color: #9a7209;
-            background-color: #f4efe4;
-            border: 1px solid #e2d5b5;
-            padding: 5px 16px;
+            color: #8c6508;
+            background-color: #f5efe2;
+            border: 1px solid #dfd0b0;
+            padding: 6px 22px;
             border-radius: 50px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            letter-spacing: 1.2px;
-            margin-bottom: 16px;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 2.5px;
+            margin-bottom: 18px;
             text-transform: uppercase;
         }
         header h1 {
-            font-size: 2.7rem;
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 3.6rem;
             color: #0f172a;
-            font-weight: 800;
+            font-weight: 700;
             margin-bottom: 14px;
-            line-height: 1.2;
-            letter-spacing: -0.5px;
+            line-height: 1.1;
+            letter-spacing: 0.5px;
         }
         header h1 span {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-style: italic;
             color: #b4860b;
+            font-weight: 700;
         }
         header p {
             font-size: 1.08rem;
             color: #475569;
             max-width: 760px;
-            margin: 0 auto 32px auto;
+            margin: 0 auto 34px auto;
+            font-weight: 400;
         }
 
         /* Clean Studio Showreel Video Frame */
         .showreel-frame {
             max-width: 840px;
-            margin: 0 auto 34px auto;
+            margin: 0 auto 36px auto;
             background-color: #ffffff;
             padding: 10px;
             border-radius: 14px;
-            border: 1px solid #e2e8f0;
-            box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+            border: 1px solid #e2dacb;
+            box-shadow: 0 22px 50px rgba(15, 23, 42, 0.08);
         }
         .showreel-frame video {
             width: 100%;
@@ -173,6 +193,7 @@
             text-decoration: none;
             font-weight: 700;
             font-size: 0.98rem;
+            letter-spacing: 0.3px;
             transition: all 0.2s ease;
         }
         .btn:hover {
@@ -195,7 +216,8 @@
             border: 1.5px solid #cbd5e1;
         }
         .btn-outline:hover {
-            border-color: #0f172a;
+            border-color: #b4860b;
+            color: #9a7209;
         }
 
         /* Main Sections */
@@ -206,22 +228,24 @@
         }
         .section-header {
             text-align: center;
-            margin-bottom: 42px;
+            margin-bottom: 44px;
         }
         .section-subtitle {
             color: #b4860b;
-            font-size: 0.82rem;
-            font-weight: 700;
+            font-size: 0.8rem;
+            font-weight: 800;
             text-transform: uppercase;
-            letter-spacing: 1.5px;
-            margin-bottom: 6px;
+            letter-spacing: 2.6px;
+            margin-bottom: 8px;
             display: block;
         }
         .section-header h2 {
-            font-size: 2rem;
+            font-family: 'Cormorant Garamond', 'Noto Sans Gujarati', serif;
+            font-size: 2.3rem;
             color: #0f172a;
-            font-weight: 800;
+            font-weight: 700;
             margin-bottom: 10px;
+            letter-spacing: 0.2px;
         }
         .section-header p {
             color: #64748b;
@@ -265,12 +289,12 @@
         .service-card h3 {
             color: #0f172a;
             margin-bottom: 8px;
-            font-size: 1.18rem;
+            font-size: 1.2rem;
             font-weight: 700;
         }
         .service-card p {
             color: #64748b;
-            font-size: 0.94rem;
+            font-size: 0.95rem;
         }
 
         /* Live Broadcast Portfolio Grid */
@@ -307,10 +331,10 @@
             display: inline-block;
             margin-top: 14px;
             font-size: 0.78rem;
-            font-weight: 700;
+            font-weight: 800;
             color: #b4860b;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 1px;
         }
         .video-box h4 {
             margin-top: 4px;
@@ -326,10 +350,10 @@
             background-color: #ffffff;
             border: 1px solid #e2d9c8;
             border-radius: 16px;
-            padding: 36px;
+            padding: 38px;
             display: flex;
             align-items: center;
-            gap: 32px;
+            gap: 34px;
             box-shadow: 0 12px 32px rgba(15, 23, 42, 0.05);
         }
         .owner-photo-box {
@@ -337,8 +361,8 @@
             flex-shrink: 0;
         }
         .owner-photo {
-            width: 165px;
-            height: 165px;
+            width: 168px;
+            height: 168px;
             border-radius: 50%;
             object-fit: cover;
             object-position: top center;
@@ -349,29 +373,33 @@
         }
         .owner-italic-name {
             display: block;
-            margin-top: 12px;
-            font-family: 'Georgia', 'Times New Roman', serif;
+            margin-top: 14px;
+            font-family: 'Cormorant Garamond', Georgia, serif;
             font-style: italic;
             font-weight: 700;
-            font-size: 1.35rem;
+            font-size: 1.75rem;
             color: #0f172a;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.6px;
+            line-height: 1.2;
         }
         .owner-role-badge {
             display: inline-block;
-            margin-top: 3px;
-            font-size: 0.78rem;
-            font-weight: 700;
+            margin-top: 5px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
             color: #9a7209;
             background-color: #faf8f2;
             border: 1px solid #e2d5b5;
-            padding: 2px 10px;
+            padding: 3px 12px;
             border-radius: 50px;
         }
         .owner-info h3 {
-            font-size: 1.55rem;
+            font-family: 'Cormorant Garamond', 'Noto Sans Gujarati', serif;
+            font-size: 1.75rem;
             color: #0f172a;
-            font-weight: 800;
+            font-weight: 700;
             margin-bottom: 10px;
         }
         .owner-info p {
@@ -385,10 +413,10 @@
             gap: 10px;
         }
         .owner-pill {
-            background-color: #f8fafc;
-            border: 1px solid #cbd5e1;
+            background-color: #faf9f6;
+            border: 1px solid #dfd7c8;
             color: #1e293b;
-            padding: 6px 12px;
+            padding: 6px 13px;
             border-radius: 6px;
             font-size: 0.84rem;
             font-weight: 600;
@@ -560,13 +588,16 @@
         footer {
             background-color: #f8fafc;
             text-align: center;
-            padding: 32px 15px;
+            padding: 34px 15px;
             color: #64748b;
             font-size: 0.9rem;
             border-top: 1px solid #e2e8f0;
         }
         footer strong {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.25rem;
             color: #0f172a;
+            letter-spacing: 0.5px;
         }
 
         /* Mobile Sticky Bottom Bar */
@@ -598,14 +629,14 @@
                 display: none;
             }
             header h1 {
-                font-size: 2rem;
+                font-size: 2.5rem;
             }
             .brand-wordmark-img {
-                height: 34px;
+                height: 36px;
             }
             .brand-round-logo {
-                width: 44px;
-                height: 44px;
+                width: 46px;
+                height: 46px;
             }
             .owner-section {
                 flex-direction: column;
@@ -639,7 +670,7 @@
         સમગ્ર ગુજરાતમાં <span>Wedding Photography</span> અને <span>Full HD YouTube Live Streaming</span> બુકિંગ ચાલુ છે
     </div>
 
-    <!-- Clean White Photographer Navbar -->
+    <!-- Clean White Photographer Letterhead / Navbar -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="brand-group">
@@ -648,499 +679,4 @@
             </div>
             <div class="nav-links">
                 <a href="#services">સર્વિસ</a>
-                <a href="#portfolio">લાઈવ સેમ્પલ</a>
-                <a href="#owner">ઓનર પરિચય</a>
-                <a href="#booking" class="nav-cta">ઓનલાઈન બુકિંગ કરો</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section with Brand Showreel Video -->
-    <header>
-        <div class="studio-tag">MALI STUDIO & MALI SPORTS LIVE • BHAVNAGAR</div>
-        <h1>Global Sports & <span>Broadcast</span></h1>
-        <p>વેડિંગ ફોટોગ્રાફી, પ્રી-વેડિંગ, ક્રિકેટ ટુર્નામેન્ટ (લાઈવ સ્કોરબોર્ડ અને થર્ડ અમ્પાયર રિવ્યુ સાથે) તેમજ શ્રીમદ્ ભાગવત કથા, રામ કથા અને ડાક ડમરુંનું મલ્ટી-કેમેરા Full HD પ્રસારણ.</p>
-
-        <!-- Studio Intro Video -->
-        <div class="showreel-frame">
-            <video autoplay muted loop playsinline poster="02.png">
-                <source src="mali studio video.mp4" type="video/mp4">
-                તમારું બ્રાઉઝર વિડીયો સપોર્ટ કરતું નથી.
-            </video>
-        </div>
-
-        <div class="hero-buttons">
-            <a href="#booking" class="btn btn-primary">📅 તારીખ બુક કરો</a>
-            <a href="https://wa.me/919737698480?text=નમસ્તે,%20મારે%20ફોટોગ્રાફી%20અથવા%20YouTube%20લાઈવ%20સ્ટ્રીમિંગ%20માટે%20માહિતી%20જોઈએ%20છે." target="_blank" class="btn btn-whatsapp">💬 ડાયરેક્ટ WhatsApp</a>
-            <a href="tel:+919737698480" class="btn btn-outline">📞 +91 97376 98480</a>
-        </div>
-    </header>
-
-    <div class="container">
-        <!-- Services Section -->
-        <div id="services" class="section-header">
-            <span class="section-subtitle">OUR EXPERTISE</span>
-            <h2>અમારી પ્રોફેશનલ સર્વિસ</h2>
-            <p>દરેક પ્રકારના વેડિંગ, સ્પોર્ટ્સ અને ધાર્મિક કાર્યક્રમો માટે અદ્યતન મલ્ટી-કેમેરા સેટઅપ</p>
-        </div>
-
-        <div class="services-grid">
-            <div class="service-card">
-                <div class="service-icon">📸</div>
-                <h3>વેડિંગ અને પ્રી-વેડિંગ</h3>
-                <p>લગ્ન પ્રસંગ, પ્રી-વેડિંગ, સિનેમેટિક વિડીયોગ્રાફી, ડ્રોન શૂટ અને QR કોડ ફોટો શેરિંગ.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">🏏</div>
-                <h3>ક્રિકેટ ટુર્નામેન્ટ લાઈવ</h3>
-                <p>1, 2 અથવા 4 કેમેરા સેટઅપ, લાઈવ સ્કોરબોર્ડ, ઇન્સ્ટન્ટ રિપ્લે અને થર્ડ અમ્પાયર રિવ્યુ.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">🕉️</div>
-                <h3>કથા અને ધાર્મિક ઉત્સવ</h3>
-                <p>રામ કથા, ભાગવત કથા અને નવચંડી યજ્ઞનું 1 થી 3 કેમેરા HD લાઈવ અને ફોટોગ્રાફી.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">🥁</div>
-                <h3>ડાક ડમરું, ડાયરો અને સ્પોર્ટ્સ</h3>
-                <p>ડાક ડમરું, સંતવાણી, ફૂટબોલ, વોલીબોલ, બેડમિન્ટન અને પિકલબોલનું YouTube લાઈવ પ્રસારણ.</p>
-            </div>
-        </div>
-
-        <!-- Live Broadcast Samples -->
-        <div id="portfolio" class="section-header">
-            <span class="section-subtitle">LIVE PORTFOLIO</span>
-            <h2>અમારા લાઈવ સ્ટ્રીમિંગના નમૂના</h2>
-            <p>ક્વોલિટી અને લાઈવ કવરેજ જોવા માટે નીચેના વીડિયો પ્લે કરો</p>
-        </div>
-
-        <div class="videos-grid">
-            <div class="video-box">
-                <div class="video-wrapper">
-                    <iframe src="https://www.youtube.com/embed/k3_JnjOoaHg" allowfullscreen></iframe>
-                </div>
-                <span class="video-tag">🏏 Cricket Live Broadcast</span>
-                <h4>રાજકોટ 11 vs ભાવનગર સેમી ફાઈનલ | ઇન્ટર કોર્પોરેશન ક્રિકેટ ટુર્નામેન્ટ</h4>
-            </div>
-
-            <div class="video-box">
-                <div class="video-wrapper">
-                    <iframe src="https://www.youtube.com/embed/r_sNyFnDPBU" allowfullscreen></iframe>
-                </div>
-                <span class="video-tag">🕉️ Katha Live Broadcast</span>
-                <h4>શ્રી રામચરિત માનસ જ્ઞાનયજ્ઞ (ભવ્ય રામકથા) - અયોધ્યા ધામ</h4>
-            </div>
-        </div>
-
-        <!-- Owner / Founder Profile Section -->
-        <div id="owner" class="owner-section">
-            <div class="owner-photo-box">
-                <img src="jaimin_mali.jpg" alt="Jaimin Mali - Founder Mali Studio" class="owner-photo">
-                <span class="owner-italic-name">Jaimin Mali</span>
-                <span class="owner-role-badge">Founder & Director</span>
-            </div>
-            <div class="owner-info">
-                <span class="section-subtitle" style="text-align: left;">MEET THE FOUNDER</span>
-                <h3>માળી સ્ટુડિયો અને માળી સ્પોર્ટ્સ લાઈવ</h3>
-                <p>ભાવનગર અને સમગ્ર ગુજરાતમાં પ્રોફેશનલ વેડિંગ ફોટોગ્રાફી, સિનેમેટિક વિડીયોગ્રાફી તેમજ મલ્ટી-કેમેરા Full HD YouTube લાઈવ બ્રોડકાસ્ટિંગની વિશ્વસનીય સેવા. અમારો મુખ્ય ઉદ્દેશ્ય તમારા યાદગાર પ્રસંગો અને સ્પોર્ટ્સ ટુર્નામેન્ટને શ્રેષ્ઠ ક્વોલિટી સાથે દુનિયા સુધી પહોંચાડવાનો છે.</p>
-                <div class="owner-highlights">
-                    <span class="owner-pill">🎥 Multi-Camera Live Setup</span>
-                    <span class="owner-pill">🏏 Official CricHeroes Streamer</span>
-                    <span class="owner-pill">📲 QR Code Instant Photo Sharing</span>
-                </div>
-            </div>
-        </div>
-
-        <!-- Smart Category-Based Online Booking Form -->
-        <div id="booking" class="booking-wrapper">
-            <div class="section-header" style="margin-bottom: 10px;">
-                <span class="section-subtitle">INSTANT WHATSAPP BOOKING</span>
-                <h2>તમારી ઈવેન્ટનું ઓનલાઈન બુકિંગ કરો</h2>
-                <p>નીચે ઈવેન્ટ પસંદ કરો — જરૂરી કેમેરા અને વિગતો પસંદ કરતા જ સીધું WhatsApp પર બુકિંગ થશે.</p>
-            </div>
-
-            <form onsubmit="sendBookingToWhatsApp(event)">
-                <div class="form-grid">
-                    <div class="form-group">
-                        <label for="clientName">તમારું પૂરું નામ *</label>
-                        <input type="text" id="clientName" placeholder="દા.ત. રાજેશભાઈ પટેલ" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="clientPhone">મોબાઈલ / WhatsApp નંબર *</label>
-                        <input type="tel" id="clientPhone" placeholder="દા.ત. 98765 43210" required>
-                    </div>
-
-                    <div class="form-group full-width">
-                        <label for="eventCategory">ઈવેન્ટનો પ્રકાર પસંદ કરો *</label>
-                        <select id="eventCategory" onchange="updateBookingPanel()" required>
-                            <option value="cricket">🏏 ક્રિકેટ ટુર્નામેન્ટ લાઈવ સ્ટ્રીમિંગ</option>
-                            <option value="wedding">💍 લગ્ન પ્રસંગ (Wedding Photography & Video)</option>
-                            <option value="prewedding">💑 પ્રી-વેડિંગ શૂટ (Pre-Wedding Shoot)</option>
-                            <option value="katha">🕉️ ભાગવત કથા / રામ કથા / યજ્ઞ લાઈવ</option>
-                            <option value="dak_sports">🥁 ડાક ડમરું / લોકડાયરો / અન્ય સ્પોર્ટ્સ</option>
-                        </select>
-                    </div>
-
-                    <!-- 1. CRICKET PANEL -->
-                    <div id="panel-cricket" class="dynamic-panel active">
-                        <span class="panel-title">🏏 ક્રિકેટ લાઈવ સ્ટ્રીમિંગ પેકેજ પસંદ કરો:</span>
-                        <div class="option-cards">
-                            <label class="radio-card">
-                                <input type="radio" name="cricketCam" value="1 કેમેરા લાઈવ સ્ટ્રીમિંગ (લાઈવ સ્કોરબોર્ડ સાથે)" checked>
-                                <div class="radio-card-text">
-                                    <strong>1 કેમેરા લાઈવ સ્ટ્રીમ</strong>
-                                    <span>Full HD YouTube લાઈવ + CricHeroes લાઈવ સ્કોરબોર્ડ</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="radio" name="cricketCam" value="2 કેમેરા લાઈવ સ્ટ્રીમિંગ + ઇન્સ્ટન્ટ રિપ્લે">
-                                <div class="radio-card-text">
-                                    <strong>2 કેમેરા લાઈવ + રિપ્લે</strong>
-                                    <span>બંને એન્ડથી કવરેજ + ઇન્સ્ટન્ટ રિપ્લે અને સ્કોરબોર્ડ</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="radio" name="cricketCam" value="4 કેમેરા પ્રોફેશનલ સેટઅપ (થર્ડ અમ્પાયર રિવ્યુ + રિપ્લે + સ્કોરબોર્ડ)">
-                                <div class="radio-card-text">
-                                    <strong>4 કેમેરા + થર્ડ અમ્પાયર રિવ્યુ</strong>
-                                    <span>કમ્પ્લેટ મલ્ટી-કેમેરા + થર્ડ અમ્પાયર રિવ્યુ + રિપ્લે</span>
-                                </div>
-                            </label>
-                        </div>
-                        <div class="date-row">
-                            <div class="form-group">
-                                <label>ટુર્નામેન્ટ શરૂ થવાની તારીખ *</label>
-                                <input type="date" id="cricketStartDate">
-                            </div>
-                            <div class="form-group">
-                                <label>પૂર્ણ થવાની તારીખ</label>
-                                <input type="date" id="cricketEndDate">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 2. WEDDING PANEL -->
-                    <div id="panel-wedding" class="dynamic-panel">
-                        <span class="panel-title">💍 લગ્ન પ્રસંગની તારીખ અને સમયગાળો:</span>
-                        <div class="date-row">
-                            <div class="form-group">
-                                <label>લગ્ન પ્રસંગ શરૂ થવાની તારીખ *</label>
-                                <input type="date" id="weddingStartDate">
-                            </div>
-                            <div class="form-group">
-                                <label>લગ્ન પ્રસંગ પૂર્ણ થવાની તારીખ *</label>
-                                <input type="date" id="weddingEndDate">
-                            </div>
-                        </div>
-                        <div class="option-cards">
-                            <label class="radio-card">
-                                <input type="checkbox" name="weddingOpt" value="ટ્રેડિશનલ ફોટોગ્રાફી અને વિડિયોગ્રાફી" checked>
-                                <div class="radio-card-text">
-                                    <strong>ફોટોગ્રાફી + વિડિયોગ્રાફી</strong>
-                                    <span>સંપૂર્ણ લગ્ન પ્રસંગ કવરેજ</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="checkbox" name="weddingOpt" value="કેન્ડિડ ફોટોગ્રાફી અને સિનેમેટિક વિડિયો">
-                                <div class="radio-card-text">
-                                    <strong>કેન્ડિડ + સિનેમેટિક</strong>
-                                    <span>હાઈલાઈટ્સ અને ફિલ્મી સ્ટાઈલ શૂટ</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="checkbox" name="weddingOpt" value="ડ્રોન શૂટ (Drone)">
-                                <div class="radio-card-text">
-                                    <strong>ડ્રોન શૂટ (Drone)</strong>
-                                    <span>જાન અને મંડપનું એરિયલ કવરેજ</span>
-                                </div>
-                            </label>
-                        </div>
-                        <div class="qr-offer-box">
-                            <input type="checkbox" id="weddingQR" checked>
-                            <label for="weddingQR">🎁 સ્પેશિયલ ઓફર: QR કોડ ઇન્સ્ટન્ટ ફોટો શેરિંગ ઉમેરો (મહેમાનો પોતાનો ફોટો તરત ડાઉનલોડ કરી શકશે)</label>
-                        </div>
-                    </div>
-
-                    <!-- 3. PRE-WEDDING PANEL -->
-                    <div id="panel-prewedding" class="dynamic-panel">
-                        <span class="panel-title">💑 પ્રી-વેડિંગ શૂટ માટે જરૂરી વિગતો પસંદ કરો:</span>
-                        <div class="form-group" style="margin-bottom: 14px;">
-                            <label>પ્રી-વેડિંગ શૂટની તારીખ *</label>
-                            <input type="date" id="preWeddingDate">
-                        </div>
-                        <div class="option-cards">
-                            <label class="radio-card">
-                                <input type="radio" name="pwVideographer" value="1 વિડિયોગ્રાફર" checked>
-                                <div class="radio-card-text">
-                                    <strong>1 વિડિયોગ્રાફર</strong>
-                                    <span>સિંગલ કેમેરા શૂટ</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="radio" name="pwVideographer" value="2 વિડિયોગ્રાફર">
-                                <div class="radio-card-text">
-                                    <strong>2 વિડિયોગ્રાફર</strong>
-                                    <span>ડબલ એંગલ પ્રોફેશનલ શૂટ</span>
-                                </div>
-                            </label>
-                        </div>
-                        <div class="option-cards">
-                            <label class="radio-card">
-                                <input type="checkbox" name="pwOpt" value="રેગ્યુલર વિડિયો" checked>
-                                <div class="radio-card-text">
-                                    <strong>રેગ્યુલર વિડિયો</strong>
-                                    <span>ફુલ સોંગ અને સ્ટોરી</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="checkbox" name="pwOpt" value="સિનેમેટોગ્રાફી વિડિયોગ્રાફી" checked>
-                                <div class="radio-card-text">
-                                    <strong>સિનેમેટોગ્રાફી વિડિયોગ્રાફી</strong>
-                                    <span>ફિલ્મી કલર ગ્રેડિંગ અને સ્લો-મોશન</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="checkbox" name="pwOpt" value="ડ્રોન શૂટ (Drone)" checked>
-                                <div class="radio-card-text">
-                                    <strong>ડ્રોન શૂટ (Drone)</strong>
-                                    <span>લોકેશનના એરિયલ શોટ્સ</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="checkbox" name="pwOpt" value="કપલ ફોટોશૂટ" checked>
-                                <div class="radio-card-text">
-                                    <strong>ફોટોશૂટ</strong>
-                                    <span>એડિટેડ હાઈ-રિઝોલ્યુશન ફોટા</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="checkbox" name="pwOpt" value="Instagram રીલ / ટીઝર (1 મિનિટ)">
-                                <div class="radio-card-text">
-                                    <strong>Instagram રીલ / ટીઝર</strong>
-                                    <span>સોશિયલ મીડિયા માટે સ્પેશિયલ ટીઝર</span>
-                                </div>
-                            </label>
-                        </div>
-                        <div class="qr-offer-box">
-                            <input type="checkbox" id="pwQR" checked>
-                            <label for="pwQR">📲 QR કોડ ફોટો શેરિંગ ઉમેરો (તમામ ફોટા સીધા મોબાઈલમાં મેળવવા માટે)</label>
-                        </div>
-                    </div>
-
-                    <!-- 4. KATHA PANEL -->
-                    <div id="panel-katha" class="dynamic-panel">
-                        <span class="panel-title">🕉️ કથા લાઈવ સ્ટ્રીમિંગ અને ફોટોગ્રાફી સેટઅપ:</span>
-                        <div class="option-cards">
-                            <label class="radio-card">
-                                <input type="radio" name="kathaCam" value="1 કેમેરા YouTube લાઈવ સ્ટ્રીમિંગ">
-                                <div class="radio-card-text">
-                                    <strong>1 કેમેરા લાઈવ</strong>
-                                    <span>સ્પષ્ટ સાઉન્ડ અને HD YouTube લાઈવ</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="radio" name="kathaCam" value="2 કેમેરા YouTube લાઈવ સ્ટ્રીમિંગ" checked>
-                                <div class="radio-card-text">
-                                    <strong>2 કેમેરા લાઈવ</strong>
-                                    <span>વ્યાસપીઠ અને ભક્તોના બંને વ્યુ સાથે</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="radio" name="kathaCam" value="3 કેમેરા પ્રોફેશનલ YouTube લાઈવ સ્ટ્રીમિંગ">
-                                <div class="radio-card-text">
-                                    <strong>3 કેમેરા પ્રોફેશનલ લાઈવ</strong>
-                                    <span>મલ્ટી-એંગલ સ્વિચિંગ અને પ્રીમિયમ પ્રસારણ</span>
-                                </div>
-                            </label>
-                        </div>
-                        <div class="date-row">
-                            <div class="form-group">
-                                <label>કથા શરૂ થવાની તારીખ *</label>
-                                <input type="date" id="kathaStartDate">
-                            </div>
-                            <div class="form-group">
-                                <label>કથા પૂર્ણ થવાની તારીખ *</label>
-                                <input type="date" id="kathaEndDate">
-                            </div>
-                        </div>
-                        <div class="option-cards" style="margin-top: 8px;">
-                            <label class="radio-card">
-                                <input type="checkbox" id="kathaPhoto">
-                                <div class="radio-card-text">
-                                    <strong>+ 1 ફોટોગ્રાફર એડ કરો</strong>
-                                    <span>પોથીયાત્રા, આરતી અને પ્રસંગના ફોટા માટે</span>
-                                </div>
-                            </label>
-                        </div>
-                        <div class="qr-offer-box">
-                            <input type="checkbox" id="kathaQR">
-                            <label for="kathaQR">📲 QR કોડ ફોટો શેરિંગ ઉમેરો (ફોટોગ્રાફર સાથે તમામ ભક્તો માટે)</label>
-                        </div>
-                    </div>
-
-                    <!-- 5. DAK DAMARU / LOK DAYRO / OTHER SPORTS PANEL -->
-                    <div id="panel-dak_sports" class="dynamic-panel">
-                        <span class="panel-title">🥁 ડાક ડમરું, લોકડાયરો અને અન્ય સ્પોર્ટ્સ સેટઅપ:</span>
-                        <div class="option-cards">
-                            <label class="radio-card">
-                                <input type="radio" name="otherCam" value="1 કેમેરા HD YouTube લાઈવ" checked>
-                                <div class="radio-card-text">
-                                    <strong>1 કેમેરા HD લાઈવ</strong>
-                                    <span>ડાક ડમરું, સંતવાણી કે સ્પોર્ટ્સ મેચ લાઈવ</span>
-                                </div>
-                            </label>
-                            <label class="radio-card">
-                                <input type="radio" name="otherCam" value="2 કેમેરા મલ્ટી-એંગલ HD લાઈવ">
-                                <div class="radio-card-text">
-                                    <strong>2 કેમેરા મલ્ટી-એંગલ લાઈવ</strong>
-                                    <span>સ્ટેજ/ગ્રાઉન્ડ અને ઓડિયન્સ બંનેના વ્યુ સાથે</span>
-                                </div>
-                            </label>
-                        </div>
-                        <div class="date-row">
-                            <div class="form-group">
-                                <label>કાર્યક્રમની તારીખ *</label>
-                                <input type="date" id="otherDate">
-                            </div>
-                            <div class="form-group">
-                                <label>કાર્યક્રમનો પ્રકાર</label>
-                                <select id="otherSubType">
-                                    <option value="ડાક ડમરું / સંતવાણી / લોકડાયરો">ડાક ડમરું / સંતવાણી / લોકડાયરો</option>
-                                    <option value="ફૂટબોલ / વોલીબોલ ટુર્નામેન્ટ">ફૂટબોલ / વોલીબોલ ટુર્નામેન્ટ</option>
-                                    <option value="બેડમિન્ટન / ટેબલ ટેનિસ / પિકલબોલ">બેડમિન્ટન / ટેબલ ટેનિસ / પિકલબોલ</option>
-                                    <option value="અન્ય સામાજિક કે સાંસ્કૃતિક કાર્યક્રમ">અન્ય સામાજિક કે સાંસ્કૃતિક કાર્યક્રમ</option>
-                                </select>
-                            </div>
-                        </div>
-                        <div class="option-cards" style="margin-top: 8px;">
-                            <label class="radio-card">
-                                <input type="checkbox" id="otherPhoto">
-                                <div class="radio-card-text">
-                                    <strong>+ 1 ફોટોગ્રાફર એડ કરો</strong>
-                                    <span>ઇવેન્ટના હાઈ-રિઝોલ્યુશન ફોટા માટે</span>
-                                </div>
-                            </label>
-                        </div>
-                    </div>
-
-                    <div class="form-group full-width">
-                        <label for="eventCity">ગામ / શહેર અને ગ્રાઉન્ડ અથવા સ્થળનું નામ *</label>
-                        <input type="text" id="eventCity" placeholder="દા.ત. ભાવનગર - સેવન સ્ટાર ગ્રાઉન્ડ" required>
-                    </div>
-                    <div class="form-group full-width">
-                        <label for="eventNotes">વધારાની ખાસ વિગત (વૈકલ્પિક)</label>
-                        <textarea id="eventNotes" rows="2" placeholder="જો કોઈ ખાસ સમય કે અન્ય સૂચના હોય તો અહીં લખો..."></textarea>
-                    </div>
-                </div>
-                <button type="submit" class="submit-booking-btn">💬 બુકિંગ વિગત WhatsApp પર મોકલો</button>
-            </form>
-        </div>
-    </div>
-
-    <footer>
-        <strong>Mali Studio & Mali Sports Live</strong> • Bhavnagar, Gujarat<br>
-        &copy; 2026 Global Sports & Broadcast. All Rights Reserved.
-    </footer>
-
-    <!-- Mobile Sticky Bottom Bar -->
-    <div class="sticky-bar">
-        <a href="#booking" style="background-color: #0f172a; color: #ffffff;">📅 બુકિંગ કરો</a>
-        <a href="https://wa.me/919737698480?text=નમસ્તે,%20મારે%20બુકિંગ%20માટે%20માહિતી%20જોઈએ%20છે." target="_blank" style="background-color: #16a34a; color: #ffffff;">💬 WhatsApp</a>
-        <a href="tel:+919737698480" style="background-color: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1;">📞 Call</a>
-    </div>
-
-    <script>
-        function updateBookingPanel() {
-            const category = document.getElementById('eventCategory').value;
-            const panels = document.querySelectorAll('.dynamic-panel');
-            panels.forEach(panel => {
-                panel.classList.remove('active');
-            });
-            const activePanel = document.getElementById('panel-' + category);
-            if (activePanel) {
-                activePanel.classList.add('active');
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            updateBookingPanel();
-        });
-
-        function sendBookingToWhatsApp(event) {
-            event.preventDefault();
-            const name = document.getElementById('clientName').value.trim();
-            const phone = document.getElementById('clientPhone').value.trim();
-            const category = document.getElementById('eventCategory').value;
-            const categorySelect = document.getElementById('eventCategory');
-            const categoryText = categorySelect.options[categorySelect.selectedIndex].text;
-            const city = document.getElementById('eventCity').value.trim();
-            const notes = document.getElementById('eventNotes').value.trim();
-
-            let detailsText = "";
-
-            if (category === 'cricket') {
-                const cam = document.querySelector('input[name="cricketCam"]:checked').value;
-                const sDate = document.getElementById('cricketStartDate').value || 'જણાવેલ નથી';
-                const eDate = document.getElementById('cricketEndDate').value;
-                detailsText += `🎥 *સેટઅપ:* ${cam}%0A`;
-                detailsText += `📅 *તારીખ:* ${sDate}${eDate ? ' થી ' + eDate : ''}%0A`;
-            } 
-            else if (category === 'wedding') {
-                const sDate = document.getElementById('weddingStartDate').value || 'જણાવેલ નથી';
-                const eDate = document.getElementById('weddingEndDate').value || 'જણાવેલ નથી';
-                const opts = Array.from(document.querySelectorAll('input[name="weddingOpt"]:checked')).map(el => el.value);
-                const qr = document.getElementById('weddingQR').checked ? 'હા (QR કોડ ફોટો શેરિંગ ઓફર)' : 'ના';
-                detailsText += `📅 *લગ્ન સમયગાળો:* ${sDate} થી ${eDate} સુધી%0A`;
-                if (opts.length) detailsText += `📸 *સર્વિસ:* ${opts.join(', ')}%0A`;
-                detailsText += `📲 *QR ફોટો શેરિંગ:* ${qr}%0A`;
-            } 
-            else if (category === 'prewedding') {
-                const pDate = document.getElementById('preWeddingDate').value || 'જણાવેલ નથી';
-                const vCount = document.querySelector('input[name="pwVideographer"]:checked').value;
-                const opts = Array.from(document.querySelectorAll('input[name="pwOpt"]:checked')).map(el => el.value);
-                const qr = document.getElementById('pwQR').checked ? 'હા (QR કોડ ફોટો શેરિંગ)' : 'ના';
-                detailsText += `📅 *શૂટ તારીખ:* ${pDate}%0A`;
-                detailsText += `🎥 *વિડિયોગ્રાફર:* ${vCount}%0A`;
-                if (opts.length) detailsText += `✨ *પેકેજ વિગત:* ${opts.join(', ')}%0A`;
-                detailsText += `📲 *QR ફોટો શેરિંગ:* ${qr}%0A`;
-            } 
-            else if (category === 'katha') {
-                const cam = document.querySelector('input[name="kathaCam"]:checked').value;
-                const sDate = document.getElementById('kathaStartDate').value || 'જણાવેલ નથી';
-                const eDate = document.getElementById('kathaEndDate').value || 'જણાવેલ નથી';
-                const photo = document.getElementById('kathaPhoto').checked ? 'હા (1 ફોટોગ્રાફર એડ)' : 'ના';
-                const qr = document.getElementById('kathaQR').checked ? 'હા (QR કોડ ફોટો શેરિંગ)' : 'ના';
-                detailsText += `🎥 *લાઈવ સેટઅપ:* ${cam}%0A`;
-                detailsText += `📅 *કથા સમયગાળો:* ${sDate} થી ${eDate} સુધી%0A`;
-                detailsText += `📸 *ફોટોગ્રાફર:* ${photo}%0A`;
-                detailsText += `📲 *QR ફોટો શેરિંગ:* ${qr}%0A`;
-            } 
-            else {
-                const oDate = document.getElementById('otherDate').value || 'જણાવેલ નથી';
-                const oCam = document.querySelector('input[name="otherCam"]:checked').value;
-                const oSub = document.getElementById('otherSubType').value;
-                const oPhoto = document.getElementById('otherPhoto').checked ? 'હા (1 ફોટોગ્રાફર એડ)' : 'ના';
-                detailsText += `🎯 *કાર્યક્રમ:* ${oSub}%0A`;
-                detailsText += `📅 *તારીખ:* ${oDate}%0A`;
-                detailsText += `🎥 *સેટઅપ:* ${oCam}%0A`;
-                detailsText += `📸 *ફોટોગ્રાફર:* ${oPhoto}%0A`;
-            }
-
-            let message = `*નવું ઓનલાઈન બુકિંગ - Mali Studio*%0A%0A` +
-                          `👤 *ક્લાયન્ટ નામ:* ${encodeURIComponent(name)}%0A` +
-                          `📞 *મોબાઈલ:* ${encodeURIComponent(phone)}%0A` +
-                          `🎯 *કેટેગરી:* ${encodeURIComponent(categoryText)}%0A` +
-                          detailsText +
-                          `📍 *સ્થળ / શહેર:* ${encodeURIComponent(city)}`;
-
-            if (notes) {
-                message += `%0A📝 *વધારાની વિગત:* ${encodeURIComponent(notes)}`;
-            }
-
-            const whatsappUrl = `https://wa.me/919737698480?text=${message}`;
-            window.open(whatsappUrl, '_blank');
-        }
-    </script>
-
-</body>
-</html>
+                <a href="#portfolio">લાઈવ સે
