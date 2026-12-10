@@ -137,7 +137,7 @@
             margin: 0 auto 32px auto;
         }
 
-        /* Clean Studio Showreel Video Frame (No Sound Button) */
+        /* Clean Studio Showreel Video Frame */
         .showreel-frame {
             max-width: 840px;
             margin: 0 auto 34px auto;
@@ -317,6 +317,81 @@
             color: #0f172a;
             font-size: 1.08rem;
             font-weight: 700;
+        }
+
+        /* Founder / Owner Section */
+        .owner-section {
+            max-width: 860px;
+            margin: 0 auto 75px auto;
+            background-color: #ffffff;
+            border: 1px solid #e2d9c8;
+            border-radius: 16px;
+            padding: 36px;
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.05);
+        }
+        .owner-photo-box {
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .owner-photo {
+            width: 165px;
+            height: 165px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top center;
+            border: 3.5px solid #c59b27;
+            box-shadow: 0 8px 22px rgba(197, 155, 39, 0.22);
+            display: block;
+            margin: 0 auto;
+        }
+        .owner-italic-name {
+            display: block;
+            margin-top: 12px;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-style: italic;
+            font-weight: 700;
+            font-size: 1.35rem;
+            color: #0f172a;
+            letter-spacing: 0.5px;
+        }
+        .owner-role-badge {
+            display: inline-block;
+            margin-top: 3px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #9a7209;
+            background-color: #faf8f2;
+            border: 1px solid #e2d5b5;
+            padding: 2px 10px;
+            border-radius: 50px;
+        }
+        .owner-info h3 {
+            font-size: 1.55rem;
+            color: #0f172a;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        .owner-info p {
+            color: #475569;
+            font-size: 0.98rem;
+            margin-bottom: 16px;
+        }
+        .owner-highlights {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .owner-pill {
+            background-color: #f8fafc;
+            border: 1px solid #cbd5e1;
+            color: #1e293b;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.84rem;
+            font-weight: 600;
         }
 
         /* Smart Dynamic Booking Section */
@@ -532,6 +607,15 @@
                 width: 44px;
                 height: 44px;
             }
+            .owner-section {
+                flex-direction: column;
+                text-align: center;
+                padding: 28px 20px;
+                gap: 20px;
+            }
+            .owner-highlights {
+                justify-content: center;
+            }
             .form-grid, .date-row {
                 grid-template-columns: 1fr;
             }
@@ -565,12 +649,13 @@
             <div class="nav-links">
                 <a href="#services">સર્વિસ</a>
                 <a href="#portfolio">લાઈવ સેમ્પલ</a>
+                <a href="#owner">ઓનર પરિચય</a>
                 <a href="#booking" class="nav-cta">ઓનલાઈન બુકિંગ કરો</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section with Brand Showreel Video (No Sound Button) -->
+    <!-- Hero Section with Brand Showreel Video -->
     <header>
         <div class="studio-tag">MALI STUDIO & MALI SPORTS LIVE • BHAVNAGAR</div>
         <h1>Global Sports & <span>Broadcast</span></h1>
@@ -647,7 +732,415 @@
             </div>
         </div>
 
+        <!-- Owner / Founder Profile Section -->
+        <div id="owner" class="owner-section">
+            <div class="owner-photo-box">
+                <img src="jaimin_mali.jpg" alt="Jaimin Mali - Founder Mali Studio" class="owner-photo">
+                <span class="owner-italic-name">Jaimin Mali</span>
+                <span class="owner-role-badge">Founder & Director</span>
+            </div>
+            <div class="owner-info">
+                <span class="section-subtitle" style="text-align: left;">MEET THE FOUNDER</span>
+                <h3>માળી સ્ટુડિયો અને માળી સ્પોર્ટ્સ લાઈવ</h3>
+                <p>ભાવનગર અને સમગ્ર ગુજરાતમાં પ્રોફેશનલ વેડિંગ ફોટોગ્રાફી, સિનેમેટિક વિડીયોગ્રાફી તેમજ મલ્ટી-કેમેરા Full HD YouTube લાઈવ બ્રોડકાસ્ટિંગની વિશ્વસનીય સેવા. અમારો મુખ્ય ઉદ્દેશ્ય તમારા યાદગાર પ્રસંગો અને સ્પોર્ટ્સ ટુર્નામેન્ટને શ્રેષ્ઠ ક્વોલિટી સાથે દુનિયા સુધી પહોંચાડવાનો છે.</p>
+                <div class="owner-highlights">
+                    <span class="owner-pill">🎥 Multi-Camera Live Setup</span>
+                    <span class="owner-pill">🏏 Official CricHeroes Streamer</span>
+                    <span class="owner-pill">📲 QR Code Instant Photo Sharing</span>
+                </div>
+            </div>
+        </div>
+
         <!-- Smart Category-Based Online Booking Form -->
         <div id="booking" class="booking-wrapper">
             <div class="section-header" style="margin-bottom: 10px;">
-                <span class="section-subtitle">INSTANT WHATSAPP B
+                <span class="section-subtitle">INSTANT WHATSAPP BOOKING</span>
+                <h2>તમારી ઈવેન્ટનું ઓનલાઈન બુકિંગ કરો</h2>
+                <p>નીચે ઈવેન્ટ પસંદ કરો — જરૂરી કેમેરા અને વિગતો પસંદ કરતા જ સીધું WhatsApp પર બુકિંગ થશે.</p>
+            </div>
+
+            <form onsubmit="sendBookingToWhatsApp(event)">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="clientName">તમારું પૂરું નામ *</label>
+                        <input type="text" id="clientName" placeholder="દા.ત. રાજેશભાઈ પટેલ" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="clientPhone">મોબાઈલ / WhatsApp નંબર *</label>
+                        <input type="tel" id="clientPhone" placeholder="દા.ત. 98765 43210" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="eventCategory">ઈવેન્ટનો પ્રકાર પસંદ કરો *</label>
+                        <select id="eventCategory" onchange="updateBookingPanel()" required>
+                            <option value="cricket">🏏 ક્રિકેટ ટુર્નામેન્ટ લાઈવ સ્ટ્રીમિંગ</option>
+                            <option value="wedding">💍 લગ્ન પ્રસંગ (Wedding Photography & Video)</option>
+                            <option value="prewedding">💑 પ્રી-વેડિંગ શૂટ (Pre-Wedding Shoot)</option>
+                            <option value="katha">🕉️ ભાગવત કથા / રામ કથા / યજ્ઞ લાઈવ</option>
+                            <option value="dak_sports">🥁 ડાક ડમરું / લોકડાયરો / અન્ય સ્પોર્ટ્સ</option>
+                        </select>
+                    </div>
+
+                    <!-- 1. CRICKET PANEL -->
+                    <div id="panel-cricket" class="dynamic-panel active">
+                        <span class="panel-title">🏏 ક્રિકેટ લાઈવ સ્ટ્રીમિંગ પેકેજ પસંદ કરો:</span>
+                        <div class="option-cards">
+                            <label class="radio-card">
+                                <input type="radio" name="cricketCam" value="1 કેમેરા લાઈવ સ્ટ્રીમિંગ (લાઈવ સ્કોરબોર્ડ સાથે)" checked>
+                                <div class="radio-card-text">
+                                    <strong>1 કેમેરા લાઈવ સ્ટ્રીમ</strong>
+                                    <span>Full HD YouTube લાઈવ + CricHeroes લાઈવ સ્કોરબોર્ડ</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="cricketCam" value="2 કેમેરા લાઈવ સ્ટ્રીમિંગ + ઇન્સ્ટન્ટ રિપ્લે">
+                                <div class="radio-card-text">
+                                    <strong>2 કેમેરા લાઈવ + રિપ્લે</strong>
+                                    <span>બંને એન્ડથી કવરેજ + ઇન્સ્ટન્ટ રિપ્લે અને સ્કોરબોર્ડ</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="cricketCam" value="4 કેમેરા પ્રોફેશનલ સેટઅપ (થર્ડ અમ્પાયર રિવ્યુ + રિપ્લે + સ્કોરબોર્ડ)">
+                                <div class="radio-card-text">
+                                    <strong>4 કેમેરા + થર્ડ અમ્પાયર રિવ્યુ</strong>
+                                    <span>કમ્પ્લેટ મલ્ટી-કેમેરા + થર્ડ અમ્પાયર રિવ્યુ + રિપ્લે</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="date-row">
+                            <div class="form-group">
+                                <label>ટુર્નામેન્ટ શરૂ થવાની તારીખ *</label>
+                                <input type="date" id="cricketStartDate">
+                            </div>
+                            <div class="form-group">
+                                <label>પૂર્ણ થવાની તારીખ</label>
+                                <input type="date" id="cricketEndDate">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. WEDDING PANEL -->
+                    <div id="panel-wedding" class="dynamic-panel">
+                        <span class="panel-title">💍 લગ્ન પ્રસંગની તારીખ અને સમયગાળો:</span>
+                        <div class="date-row">
+                            <div class="form-group">
+                                <label>લગ્ન પ્રસંગ શરૂ થવાની તારીખ *</label>
+                                <input type="date" id="weddingStartDate">
+                            </div>
+                            <div class="form-group">
+                                <label>લગ્ન પ્રસંગ પૂર્ણ થવાની તારીખ *</label>
+                                <input type="date" id="weddingEndDate">
+                            </div>
+                        </div>
+                        <div class="option-cards">
+                            <label class="radio-card">
+                                <input type="checkbox" name="weddingOpt" value="ટ્રેડિશનલ ફોટોગ્રાફી અને વિડિયોગ્રાફી" checked>
+                                <div class="radio-card-text">
+                                    <strong>ફોટોગ્રાફી + વિડિયોગ્રાફી</strong>
+                                    <span>સંપૂર્ણ લગ્ન પ્રસંગ કવરેજ</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="checkbox" name="weddingOpt" value="કેન્ડિડ ફોટોગ્રાફી અને સિનેમેટિક વિડિયો">
+                                <div class="radio-card-text">
+                                    <strong>કેન્ડિડ + સિનેમેટિક</strong>
+                                    <span>હાઈલાઈટ્સ અને ફિલ્મી સ્ટાઈલ શૂટ</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="checkbox" name="weddingOpt" value="ડ્રોન શૂટ (Drone)">
+                                <div class="radio-card-text">
+                                    <strong>ડ્રોન શૂટ (Drone)</strong>
+                                    <span>જાન અને મંડપનું એરિયલ કવરેજ</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="qr-offer-box">
+                            <input type="checkbox" id="weddingQR" checked>
+                            <label for="weddingQR">🎁 સ્પેશિયલ ઓફર: QR કોડ ઇન્સ્ટન્ટ ફોટો શેરિંગ ઉમેરો (મહેમાનો પોતાનો ફોટો તરત ડાઉનલોડ કરી શકશે)</label>
+                        </div>
+                    </div>
+
+                    <!-- 3. PRE-WEDDING PANEL -->
+                    <div id="panel-prewedding" class="dynamic-panel">
+                        <span class="panel-title">💑 પ્રી-વેડિંગ શૂટ માટે જરૂરી વિગતો પસંદ કરો:</span>
+                        <div class="form-group" style="margin-bottom: 14px;">
+                            <label>પ્રી-વેડિંગ શૂટની તારીખ *</label>
+                            <input type="date" id="preWeddingDate">
+                        </div>
+                        <div class="option-cards">
+                            <label class="radio-card">
+                                <input type="radio" name="pwVideographer" value="1 વિડિયોગ્રાફર" checked>
+                                <div class="radio-card-text">
+                                    <strong>1 વિડિયોગ્રાફર</strong>
+                                    <span>સિંગલ કેમેરા શૂટ</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="pwVideographer" value="2 વિડિયોગ્રાફર">
+                                <div class="radio-card-text">
+                                    <strong>2 વિડિયોગ્રાફર</strong>
+                                    <span>ડબલ એંગલ પ્રોફેશનલ શૂટ</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="option-cards">
+                            <label class="radio-card">
+                                <input type="checkbox" name="pwOpt" value="રેગ્યુલર વિડિયો" checked>
+                                <div class="radio-card-text">
+                                    <strong>રેગ્યુલર વિડિયો</strong>
+                                    <span>ફુલ સોંગ અને સ્ટોરી</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="checkbox" name="pwOpt" value="સિનેમેટોગ્રાફી વિડિયોગ્રાફી" checked>
+                                <div class="radio-card-text">
+                                    <strong>સિનેમેટોગ્રાફી વિડિયોગ્રાફી</strong>
+                                    <span>ફિલ્મી કલર ગ્રેડિંગ અને સ્લો-મોશન</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="checkbox" name="pwOpt" value="ડ્રોન શૂટ (Drone)" checked>
+                                <div class="radio-card-text">
+                                    <strong>ડ્રોન શૂટ (Drone)</strong>
+                                    <span>લોકેશનના એરિયલ શોટ્સ</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="checkbox" name="pwOpt" value="કપલ ફોટોશૂટ" checked>
+                                <div class="radio-card-text">
+                                    <strong>ફોટોશૂટ</strong>
+                                    <span>એડિટેડ હાઈ-રિઝોલ્યુશન ફોટા</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="checkbox" name="pwOpt" value="Instagram રીલ / ટીઝર (1 મિનિટ)">
+                                <div class="radio-card-text">
+                                    <strong>Instagram રીલ / ટીઝર</strong>
+                                    <span>સોશિયલ મીડિયા માટે સ્પેશિયલ ટીઝર</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="qr-offer-box">
+                            <input type="checkbox" id="pwQR" checked>
+                            <label for="pwQR">📲 QR કોડ ફોટો શેરિંગ ઉમેરો (તમામ ફોટા સીધા મોબાઈલમાં મેળવવા માટે)</label>
+                        </div>
+                    </div>
+
+                    <!-- 4. KATHA PANEL -->
+                    <div id="panel-katha" class="dynamic-panel">
+                        <span class="panel-title">🕉️ કથા લાઈવ સ્ટ્રીમિંગ અને ફોટોગ્રાફી સેટઅપ:</span>
+                        <div class="option-cards">
+                            <label class="radio-card">
+                                <input type="radio" name="kathaCam" value="1 કેમેરા YouTube લાઈવ સ્ટ્રીમિંગ">
+                                <div class="radio-card-text">
+                                    <strong>1 કેમેરા લાઈવ</strong>
+                                    <span>સ્પષ્ટ સાઉન્ડ અને HD YouTube લાઈવ</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="kathaCam" value="2 કેમેરા YouTube લાઈવ સ્ટ્રીમિંગ" checked>
+                                <div class="radio-card-text">
+                                    <strong>2 કેમેરા લાઈવ</strong>
+                                    <span>વ્યાસપીઠ અને ભક્તોના બંને વ્યુ સાથે</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="kathaCam" value="3 કેમેરા પ્રોફેશનલ YouTube લાઈવ સ્ટ્રીમિંગ">
+                                <div class="radio-card-text">
+                                    <strong>3 કેમેરા પ્રોફેશનલ લાઈવ</strong>
+                                    <span>મલ્ટી-એંગલ સ્વિચિંગ અને પ્રીમિયમ પ્રસારણ</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="date-row">
+                            <div class="form-group">
+                                <label>કથા શરૂ થવાની તારીખ *</label>
+                                <input type="date" id="kathaStartDate">
+                            </div>
+                            <div class="form-group">
+                                <label>કથા પૂર્ણ થવાની તારીખ *</label>
+                                <input type="date" id="kathaEndDate">
+                            </div>
+                        </div>
+                        <div class="option-cards" style="margin-top: 8px;">
+                            <label class="radio-card">
+                                <input type="checkbox" id="kathaPhoto">
+                                <div class="radio-card-text">
+                                    <strong>+ 1 ફોટોગ્રાફર એડ કરો</strong>
+                                    <span>પોથીયાત્રા, આરતી અને પ્રસંગના ફોટા માટે</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="qr-offer-box">
+                            <input type="checkbox" id="kathaQR">
+                            <label for="kathaQR">📲 QR કોડ ફોટો શેરિંગ ઉમેરો (ફોટોગ્રાફર સાથે તમામ ભક્તો માટે)</label>
+                        </div>
+                    </div>
+
+                    <!-- 5. DAK DAMARU / LOK DAYRO / OTHER SPORTS PANEL -->
+                    <div id="panel-dak_sports" class="dynamic-panel">
+                        <span class="panel-title">🥁 ડાક ડમરું, લોકડાયરો અને અન્ય સ્પોર્ટ્સ સેટઅપ:</span>
+                        <div class="option-cards">
+                            <label class="radio-card">
+                                <input type="radio" name="otherCam" value="1 કેમેરા HD YouTube લાઈવ" checked>
+                                <div class="radio-card-text">
+                                    <strong>1 કેમેરા HD લાઈવ</strong>
+                                    <span>ડાક ડમરું, સંતવાણી કે સ્પોર્ટ્સ મેચ લાઈવ</span>
+                                </div>
+                            </label>
+                            <label class="radio-card">
+                                <input type="radio" name="otherCam" value="2 કેમેરા મલ્ટી-એંગલ HD લાઈવ">
+                                <div class="radio-card-text">
+                                    <strong>2 કેમેરા મલ્ટી-એંગલ લાઈવ</strong>
+                                    <span>સ્ટેજ/ગ્રાઉન્ડ અને ઓડિયન્સ બંનેના વ્યુ સાથે</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="date-row">
+                            <div class="form-group">
+                                <label>કાર્યક્રમની તારીખ *</label>
+                                <input type="date" id="otherDate">
+                            </div>
+                            <div class="form-group">
+                                <label>કાર્યક્રમનો પ્રકાર</label>
+                                <select id="otherSubType">
+                                    <option value="ડાક ડમરું / સંતવાણી / લોકડાયરો">ડાક ડમરું / સંતવાણી / લોકડાયરો</option>
+                                    <option value="ફૂટબોલ / વોલીબોલ ટુર્નામેન્ટ">ફૂટબોલ / વોલીબોલ ટુર્નામેન્ટ</option>
+                                    <option value="બેડમિન્ટન / ટેબલ ટેનિસ / પિકલબોલ">બેડમિન્ટન / ટેબલ ટેનિસ / પિકલબોલ</option>
+                                    <option value="અન્ય સામાજિક કે સાંસ્કૃતિક કાર્યક્રમ">અન્ય સામાજિક કે સાંસ્કૃતિક કાર્યક્રમ</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="option-cards" style="margin-top: 8px;">
+                            <label class="radio-card">
+                                <input type="checkbox" id="otherPhoto">
+                                <div class="radio-card-text">
+                                    <strong>+ 1 ફોટોગ્રાફર એડ કરો</strong>
+                                    <span>ઇવેન્ટના હાઈ-રિઝોલ્યુશન ફોટા માટે</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="eventCity">ગામ / શહેર અને ગ્રાઉન્ડ અથવા સ્થળનું નામ *</label>
+                        <input type="text" id="eventCity" placeholder="દા.ત. ભાવનગર - સેવન સ્ટાર ગ્રાઉન્ડ" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="eventNotes">વધારાની ખાસ વિગત (વૈકલ્પિક)</label>
+                        <textarea id="eventNotes" rows="2" placeholder="જો કોઈ ખાસ સમય કે અન્ય સૂચના હોય તો અહીં લખો..."></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="submit-booking-btn">💬 બુકિંગ વિગત WhatsApp પર મોકલો</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <strong>Mali Studio & Mali Sports Live</strong> • Bhavnagar, Gujarat<br>
+        &copy; 2026 Global Sports & Broadcast. All Rights Reserved.
+    </footer>
+
+    <!-- Mobile Sticky Bottom Bar -->
+    <div class="sticky-bar">
+        <a href="#booking" style="background-color: #0f172a; color: #ffffff;">📅 બુકિંગ કરો</a>
+        <a href="https://wa.me/919737698480?text=નમસ્તે,%20મારે%20બુકિંગ%20માટે%20માહિતી%20જોઈએ%20છે." target="_blank" style="background-color: #16a34a; color: #ffffff;">💬 WhatsApp</a>
+        <a href="tel:+919737698480" style="background-color: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1;">📞 Call</a>
+    </div>
+
+    <script>
+        function updateBookingPanel() {
+            const category = document.getElementById('eventCategory').value;
+            const panels = document.querySelectorAll('.dynamic-panel');
+            panels.forEach(panel => {
+                panel.classList.remove('active');
+            });
+            const activePanel = document.getElementById('panel-' + category);
+            if (activePanel) {
+                activePanel.classList.add('active');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            updateBookingPanel();
+        });
+
+        function sendBookingToWhatsApp(event) {
+            event.preventDefault();
+            const name = document.getElementById('clientName').value.trim();
+            const phone = document.getElementById('clientPhone').value.trim();
+            const category = document.getElementById('eventCategory').value;
+            const categorySelect = document.getElementById('eventCategory');
+            const categoryText = categorySelect.options[categorySelect.selectedIndex].text;
+            const city = document.getElementById('eventCity').value.trim();
+            const notes = document.getElementById('eventNotes').value.trim();
+
+            let detailsText = "";
+
+            if (category === 'cricket') {
+                const cam = document.querySelector('input[name="cricketCam"]:checked').value;
+                const sDate = document.getElementById('cricketStartDate').value || 'જણાવેલ નથી';
+                const eDate = document.getElementById('cricketEndDate').value;
+                detailsText += `🎥 *સેટઅપ:* ${cam}%0A`;
+                detailsText += `📅 *તારીખ:* ${sDate}${eDate ? ' થી ' + eDate : ''}%0A`;
+            } 
+            else if (category === 'wedding') {
+                const sDate = document.getElementById('weddingStartDate').value || 'જણાવેલ નથી';
+                const eDate = document.getElementById('weddingEndDate').value || 'જણાવેલ નથી';
+                const opts = Array.from(document.querySelectorAll('input[name="weddingOpt"]:checked')).map(el => el.value);
+                const qr = document.getElementById('weddingQR').checked ? 'હા (QR કોડ ફોટો શેરિંગ ઓફર)' : 'ના';
+                detailsText += `📅 *લગ્ન સમયગાળો:* ${sDate} થી ${eDate} સુધી%0A`;
+                if (opts.length) detailsText += `📸 *સર્વિસ:* ${opts.join(', ')}%0A`;
+                detailsText += `📲 *QR ફોટો શેરિંગ:* ${qr}%0A`;
+            } 
+            else if (category === 'prewedding') {
+                const pDate = document.getElementById('preWeddingDate').value || 'જણાવેલ નથી';
+                const vCount = document.querySelector('input[name="pwVideographer"]:checked').value;
+                const opts = Array.from(document.querySelectorAll('input[name="pwOpt"]:checked')).map(el => el.value);
+                const qr = document.getElementById('pwQR').checked ? 'હા (QR કોડ ફોટો શેરિંગ)' : 'ના';
+                detailsText += `📅 *શૂટ તારીખ:* ${pDate}%0A`;
+                detailsText += `🎥 *વિડિયોગ્રાફર:* ${vCount}%0A`;
+                if (opts.length) detailsText += `✨ *પેકેજ વિગત:* ${opts.join(', ')}%0A`;
+                detailsText += `📲 *QR ફોટો શેરિંગ:* ${qr}%0A`;
+            } 
+            else if (category === 'katha') {
+                const cam = document.querySelector('input[name="kathaCam"]:checked').value;
+                const sDate = document.getElementById('kathaStartDate').value || 'જણાવેલ નથી';
+                const eDate = document.getElementById('kathaEndDate').value || 'જણાવેલ નથી';
+                const photo = document.getElementById('kathaPhoto').checked ? 'હા (1 ફોટોગ્રાફર એડ)' : 'ના';
+                const qr = document.getElementById('kathaQR').checked ? 'હા (QR કોડ ફોટો શેરિંગ)' : 'ના';
+                detailsText += `🎥 *લાઈવ સેટઅપ:* ${cam}%0A`;
+                detailsText += `📅 *કથા સમયગાળો:* ${sDate} થી ${eDate} સુધી%0A`;
+                detailsText += `📸 *ફોટોગ્રાફર:* ${photo}%0A`;
+                detailsText += `📲 *QR ફોટો શેરિંગ:* ${qr}%0A`;
+            } 
+            else {
+                const oDate = document.getElementById('otherDate').value || 'જણાવેલ નથી';
+                const oCam = document.querySelector('input[name="otherCam"]:checked').value;
+                const oSub = document.getElementById('otherSubType').value;
+                const oPhoto = document.getElementById('otherPhoto').checked ? 'હા (1 ફોટોગ્રાફર એડ)' : 'ના';
+                detailsText += `🎯 *કાર્યક્રમ:* ${oSub}%0A`;
+                detailsText += `📅 *તારીખ:* ${oDate}%0A`;
+                detailsText += `🎥 *સેટઅપ:* ${oCam}%0A`;
+                detailsText += `📸 *ફોટોગ્રાફર:* ${oPhoto}%0A`;
+            }
+
+            let message = `*નવું ઓનલાઈન બુકિંગ - Mali Studio*%0A%0A` +
+                          `👤 *ક્લાયન્ટ નામ:* ${encodeURIComponent(name)}%0A` +
+                          `📞 *મોબાઈલ:* ${encodeURIComponent(phone)}%0A` +
+                          `🎯 *કેટેગરી:* ${encodeURIComponent(categoryText)}%0A` +
+                          detailsText +
+                          `📍 *સ્થળ / શહેર:* ${encodeURIComponent(city)}`;
+
+            if (notes) {
+                message += `%0A📝 *વધારાની વિગત:* ${encodeURIComponent(notes)}`;
+            }
+
+            const whatsappUrl = `https://wa.me/919737698480?text=${message}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+
+</body>
+</html>
