@@ -137,7 +137,7 @@
             margin: 0 auto 32px auto;
         }
 
-        /* Studio Showreel / Trailer Video Frame */
+        /* Clean Studio Showreel Video Frame (No Sound Button) */
         .showreel-frame {
             max-width: 840px;
             margin: 0 auto 34px auto;
@@ -146,7 +146,6 @@
             border-radius: 14px;
             border: 1px solid #e2e8f0;
             box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
-            position: relative;
         }
         .showreel-frame video {
             width: 100%;
@@ -155,20 +154,6 @@
             max-height: 470px;
             object-fit: cover;
             background-color: #000;
-        }
-        .sound-btn {
-            position: absolute;
-            bottom: 22px;
-            right: 22px;
-            background: rgba(255, 255, 255, 0.92);
-            color: #0f172a;
-            border: 1px solid #cbd5e1;
-            padding: 7px 15px;
-            border-radius: 50px;
-            font-size: 0.82rem;
-            font-weight: 700;
-            cursor: pointer;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
         }
 
         /* Hero Buttons */
@@ -334,15 +319,15 @@
             font-weight: 700;
         }
 
-        /* Direct Online Booking Form Section */
+        /* Smart Dynamic Booking Section */
         .booking-wrapper {
             background-color: #faf9f6;
-            border: 1px solid #e2d9c8;
+            border: 1.5px solid #e2d9c8;
             border-radius: 16px;
             padding: 45px 35px;
-            max-width: 820px;
+            max-width: 860px;
             margin: 0 auto;
-            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
         }
         .form-grid {
             display: grid;
@@ -359,9 +344,9 @@
             grid-column: 1 / -1;
         }
         .form-group label {
-            font-size: 0.9rem;
+            font-size: 0.92rem;
             font-weight: 700;
-            color: #1e293b;
+            color: #0f172a;
             margin-bottom: 6px;
         }
         .form-group input,
@@ -381,21 +366,119 @@
         .form-group textarea:focus {
             border-color: #b4860b;
         }
+
+        /* Dynamic Category Panels */
+        .dynamic-panel {
+            grid-column: 1 / -1;
+            background-color: #ffffff;
+            border: 1px solid #e2d9c8;
+            border-left: 4px solid #b4860b;
+            border-radius: 10px;
+            padding: 20px;
+            display: none;
+            margin-top: 4px;
+        }
+        .dynamic-panel.active {
+            display: block;
+            animation: fadeIn 0.25s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .panel-title {
+            font-size: 1rem;
+            font-weight: 800;
+            color: #9a7209;
+            margin-bottom: 14px;
+            display: block;
+        }
+        .option-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+        .radio-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 12px 14px;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 8px;
+            cursor: pointer;
+            background-color: #f8fafc;
+            transition: 0.2s;
+        }
+        .radio-card:hover {
+            border-color: #b4860b;
+            background-color: #faf8f2;
+        }
+        .radio-card input {
+            margin-top: 4px;
+            accent-color: #b4860b;
+            width: 16px;
+            height: 16px;
+        }
+        .radio-card-text strong {
+            display: block;
+            font-size: 0.94rem;
+            color: #0f172a;
+        }
+        .radio-card-text span {
+            display: block;
+            font-size: 0.82rem;
+            color: #64748b;
+            margin-top: 2px;
+        }
+
+        /* QR Offer Highlight Box */
+        .qr-offer-box {
+            background-color: #f0fdf4;
+            border: 1px dashed #16a34a;
+            border-radius: 8px;
+            padding: 12px 14px;
+            margin-top: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .qr-offer-box input {
+            width: 18px;
+            height: 18px;
+            accent-color: #16a34a;
+        }
+        .qr-offer-box label {
+            margin-bottom: 0 !important;
+            color: #15803d !important;
+            font-size: 0.92rem !important;
+            cursor: pointer;
+        }
+
+        .date-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 12px;
+        }
+
         .submit-booking-btn {
             width: 100%;
-            margin-top: 22px;
+            margin-top: 24px;
             background-color: #16a34a;
             color: #ffffff;
             border: none;
-            padding: 15px 24px;
-            border-radius: 8px;
-            font-size: 1.05rem;
+            padding: 16px 24px;
+            border-radius: 10px;
+            font-size: 1.08rem;
             font-weight: 700;
             cursor: pointer;
-            transition: background-color 0.2s;
+            box-shadow: 0 6px 18px rgba(22, 163, 74, 0.25);
+            transition: background-color 0.2s, transform 0.2s;
         }
         .submit-booking-btn:hover {
             background-color: #15803d;
+            transform: translateY(-2px);
         }
 
         /* Footer */
@@ -449,11 +532,11 @@
                 width: 44px;
                 height: 44px;
             }
-            .form-grid {
+            .form-grid, .date-row {
                 grid-template-columns: 1fr;
             }
             .booking-wrapper {
-                padding: 30px 20px;
+                padding: 28px 18px;
             }
         }
         @media (min-width: 768px) {
@@ -487,19 +570,18 @@
         </div>
     </nav>
 
-    <!-- Hero Section with Brand Showreel Video -->
+    <!-- Hero Section with Brand Showreel Video (No Sound Button) -->
     <header>
         <div class="studio-tag">MALI STUDIO & MALI SPORTS LIVE • BHAVNAGAR</div>
         <h1>Global Sports & <span>Broadcast</span></h1>
-        <p>વેડિંગ ફોટોગ્રાફી, ક્રિકેટ અને તમામ ઈન્ડોર-આઉટડોર સ્પોર્ટ્સ ટુર્નામેન્ટ (લાઈવ સ્કોરબોર્ડ સાથે) તેમજ શ્રીમદ્ ભાગવત કથા, રામ કથા અને ડાક ડમરુંનું મલ્ટી-કેમેરા Full HD પ્રસારણ.</p>
+        <p>વેડિંગ ફોટોગ્રાફી, પ્રી-વેડિંગ, ક્રિકેટ ટુર્નામેન્ટ (લાઈવ સ્કોરબોર્ડ અને થર્ડ અમ્પાયર રિવ્યુ સાથે) તેમજ શ્રીમદ્ ભાગવત કથા, રામ કથા અને ડાક ડમરુંનું મલ્ટી-કેમેરા Full HD પ્રસારણ.</p>
 
         <!-- Studio Intro Video -->
         <div class="showreel-frame">
-            <video id="brandVideo" autoplay muted loop playsinline poster="02.png">
+            <video autoplay muted loop playsinline poster="02.png">
                 <source src="mali studio video.mp4" type="video/mp4">
                 તમારું બ્રાઉઝર વિડીયો સપોર્ટ કરતું નથી.
             </video>
-            <button class="sound-btn" onclick="toggleMute()" id="soundBtn">🔇 અવાજ ચાલુ કરો</button>
         </div>
 
         <div class="hero-buttons">
@@ -521,22 +603,22 @@
             <div class="service-card">
                 <div class="service-icon">📸</div>
                 <h3>વેડિંગ અને પ્રી-વેડિંગ</h3>
-                <p>લગ્ન પ્રસંગ, પ્રી-વેડિંગ, કેન્ડિડ ફોટોગ્રાફી, સિનેમેટિક વિડીયોગ્રાફી અને QR કોડ ફોટો શેરિંગ.</p>
+                <p>લગ્ન પ્રસંગ, પ્રી-વેડિંગ, સિનેમેટિક વિડીયોગ્રાફી, ડ્રોન શૂટ અને QR કોડ ફોટો શેરિંગ.</p>
             </div>
             <div class="service-card">
                 <div class="service-icon">🏏</div>
                 <h3>ક્રિકેટ ટુર્નામેન્ટ લાઈવ</h3>
-                <p>CricHeroes લાઈવ સ્કોરબોર્ડ ઓવરલે, મલ્ટી-કેમેરા એંગલ, ઇન્સ્ટન્ટ રિપ્લે અને હાઈલાઈટ્સ.</p>
-            </div>
-            <div class="service-card">
-                <div class="service-icon">🏸</div>
-                <h3>તમામ સ્પોર્ટ્સ ઈવેન્ટ</h3>
-                <p>ફૂટબોલ, વોલીબોલ, બેડમિન્ટન, ટેબલ ટેનિસ અને પિકલબોલ ટુર્નામેન્ટનું સીધું YouTube પ્રસારણ.</p>
+                <p>1, 2 અથવા 4 કેમેરા સેટઅપ, લાઈવ સ્કોરબોર્ડ, ઇન્સ્ટન્ટ રિપ્લે અને થર્ડ અમ્પાયર રિવ્યુ.</p>
             </div>
             <div class="service-card">
                 <div class="service-icon">🕉️</div>
-                <h3>કથા, ડાક ડમરું અને ડાયરો</h3>
-                <p>રામ કથા, ભાગવત કથા, નવચંડી યજ્ઞ, ડાક ડમરું અને સંતવાણીનું સ્પષ્ટ સાઉન્ડ સાથે HD લાઈવ.</p>
+                <h3>કથા અને ધાર્મિક ઉત્સવ</h3>
+                <p>રામ કથા, ભાગવત કથા અને નવચંડી યજ્ઞનું 1 થી 3 કેમેરા HD લાઈવ અને ફોટોગ્રાફી.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🥁</div>
+                <h3>ડાક ડમરું, ડાયરો અને સ્પોર્ટ્સ</h3>
+                <p>ડાક ડમરું, સંતવાણી, ફૂટબોલ, વોલીબોલ, બેડમિન્ટન અને પિકલબોલનું YouTube લાઈવ પ્રસારણ.</p>
             </div>
         </div>
 
@@ -565,41 +647,7 @@
             </div>
         </div>
 
-        <!-- Direct Client Online Booking Form -->
+        <!-- Smart Category-Based Online Booking Form -->
         <div id="booking" class="booking-wrapper">
             <div class="section-header" style="margin-bottom: 10px;">
-                <span class="section-subtitle">ONLINE INQUIRY & BOOKING</span>
-                <h2>તમારી ઈવેન્ટનું ઓનલાઈન બુકિંગ કરો</h2>
-                <p>નીચેની વિગતો ભરીને બટન દબાવો — તમારી બુકિંગ રિક્વેસ્ટ સીધી અમારા WhatsApp પર આવી જશે.</p>
-            </div>
-
-            <form onsubmit="sendBookingToWhatsApp(event)">
-                <div class="form-grid">
-                    <div class="form-group">
-                        <label for="clientName">તમારું પૂરું નામ *</label>
-                        <input type="text" id="clientName" placeholder="દા.ત. રાજેશભાઈ પટેલ" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="clientPhone">તમારો મોબાઈલ / WhatsApp નંબર *</label>
-                        <input type="tel" id="clientPhone" placeholder="દા.ત. 98765 43210" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="eventType">ઈવેન્ટનો પ્રકાર પસંદ કરો *</label>
-                        <select id="eventType" required>
-                            <option value="ક્રિકેટ / સ્પોર્ટ્સ ટુર્નામેન્ટ લાઈવ">🏏 ક્રિકેટ / સ્પોર્ટ્સ ટુર્નામેન્ટ લાઈવ</option>
-                            <option value="વેડિંગ / પ્રી-વેડિંગ ફોટોગ્રાફી">📸 વેડિંગ / પ્રી-વેડિંગ ફોટોગ્રાફી</option>
-                            <option value="ભાગવત કથા / રામ કથા / યજ્ઞ લાઈવ">🕉️ ભાગવત કથા / રામ કથા / યજ્ઞ લાઈવ</option>
-                            <option value="ડાક ડમરું / લોકડાયરો / ભજન લાઈવ">🥁 ડાક ડમરું / લોકડાયરો / ભજન લાઈવ</option>
-                            <option value="અન્ય કાર્યક્રમ">✨ અન્ય કાર્યક્રમ</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="eventDate">કાર્યક્રમની તારીખ *</label>
-                        <input type="date" id="eventDate" required>
-                    </div>
-                    <div class="form-group full-width">
-                        <label for="eventCity">ગામ / શહેર અને ગ્રાઉન્ડ અથવા સ્થળનું નામ *</label>
-                        <input type="text" id="eventCity" placeholder="દા.ત. ભાવનગર - સેવન સ્ટાર ગ્રાઉન્ડ" required>
-                    </div>
-                    <div class="form-group full-width">
-                        <labe
+                <span class="section-subtitle">INSTANT WHATSAPP B
